@@ -13,7 +13,7 @@
 def main():
     N = int(input())
     memony = list(map(int, input().split()))
-    dp = [-9999] * (N + 1)
+    dp = [-9999999] * (N + 1)
     dp[1] = memony[0]
     
     for i in range(2, N + 1):
