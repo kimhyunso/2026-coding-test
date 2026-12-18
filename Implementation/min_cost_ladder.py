@@ -20,6 +20,7 @@ def main():
 
     
     for i in range(2, N + 1):
+        # 힘의 최소 밟은칸(1칸, 2칸) + 현재 칸 
         memo[i] = min(memo[i - 1] , memo[i - 2]) + floor[i-1]
     
     print(memo[N])
